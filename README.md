@@ -1,5 +1,9 @@
 # Your Fridge Light Saw Everything at 3 A.M.
 
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/samidyt/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d-makefun/rank.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/samidyt/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d-makefun/reward.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+
 make.fun bounty entry — a small program that writes one funny line,
 spoken by the fridge light at 3 a.m., to `/output/entry.txt`.
 
